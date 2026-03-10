@@ -1,0 +1,91 @@
+Region,Cancer_Type,Avg_Incidence,Avg_Mortality,Avg_Survival_5yr,Total_New_Cases,Total_Deaths
+Africa,Bladder,7.28,2.76,56.52,676,223
+Africa,Brain,2.93,2.68,56.66,233,201
+Africa,Breast,38.02,11.78,56.79,3819,1168
+Africa,Cervical,9.92,5.97,56.35,936,556
+Africa,Colorectal,17.97,9.38,56.94,1764,917
+Africa,Esophageal,4.72,4.91,56.58,407,448
+Africa,Kidney,5.73,2.31,56.55,504,164
+Africa,Leukemia,5.44,3.67,56.84,486,327
+Africa,Liver,6.96,7.38,57.22,634,712
+Africa,Lung,21.3,19.8,57.02,2105,2024
+Africa,Ovarian,4.99,3.34,56.9,442,289
+Africa,Pancreatic,6.34,6.41,57.0,575,613
+Africa,Prostate,23.34,6.6,56.8,2297,635
+Africa,Stomach,8.3,7.64,57.03,786,734
+Africa,Thyroid,7.67,0.43,56.83,718,12
+Americas,Bladder,11.15,3.62,66.63,1220,361
+Americas,Brain,4.58,3.5,65.64,471,349
+Americas,Breast,60.78,15.18,65.97,6961,1695
+Americas,Cervical,15.38,7.78,66.39,1716,841
+Americas,Colorectal,29.42,12.34,66.34,3360,1353
+Americas,Esophageal,7.27,6.39,66.4,786,695
+Americas,Kidney,9.06,3.04,65.71,984,297
+Americas,Leukemia,8.5,4.86,66.15,910,509
+Americas,Liver,10.82,9.5,66.47,1183,1054
+Americas,Lung,33.14,25.7,65.48,3805,2911
+Americas,Ovarian,7.8,4.37,66.21,835,446
+Americas,Pancreatic,9.95,8.35,65.95,1094,916
+Americas,Prostate,36.23,8.73,66.93,4075,954
+Americas,Stomach,13.02,10.05,66.94,1450,1119
+Americas,Thyroid,11.76,0.56,65.82,1294,37
+Asia,Bladder,8.68,2.93,63.11,4509,1481
+Asia,Brain,3.52,2.85,62.57,1767,1447
+Asia,Breast,43.93,12.39,64.01,22719,6440
+Asia,Cervical,12.12,6.28,63.51,6353,3259
+Asia,Colorectal,21.53,9.85,63.33,11423,5124
+Asia,Esophageal,5.71,5.17,63.23,2898,2680
+Asia,Kidney,6.67,2.47,63.01,3409,1229
+Asia,Leukemia,6.61,3.92,63.65,3351,2003
+Asia,Liver,8.38,7.76,63.46,4236,4022
+Asia,Lung,25.76,21.06,63.32,13276,10990
+Asia,Ovarian,6.05,3.58,63.77,3115,1766
+Asia,Pancreatic,7.46,6.76,63.56,3915,3500
+Asia,Prostate,28.12,7.04,63.77,14777,3652
+Asia,Stomach,10.12,8.13,63.25,5252,4214
+Asia,Thyroid,9.33,0.45,63.75,4857,175
+Europe,Bladder,12.33,3.85,67.76,988,247
+Europe,Brain,5.01,3.74,68.14,333,234
+Europe,Breast,65.74,16.32,67.95,5622,1343
+Europe,Cervical,16.81,8.32,67.76,1343,625
+Europe,Colorectal,31.58,13.08,68.11,2671,1054
+Europe,Esophageal,8.12,6.85,68.49,594,505
+Europe,Kidney,10.02,3.25,66.86,768,202
+Europe,Leukemia,9.4,5.2,68.09,708,355
+Europe,Liver,11.96,10.26,68.09,959,811
+Europe,Lung,36.56,27.71,67.71,3093,2361
+Europe,Ovarian,8.48,4.72,68.11,615,320
+Europe,Pancreatic,11.04,8.93,68.25,877,672
+Europe,Prostate,39.94,9.24,68.35,3368,705
+Europe,Stomach,14.12,10.67,68.19,1125,859
+Europe,Thyroid,13.12,0.6,67.82,1040,0
+Middle East,Bladder,11.55,3.73,65.53,237,54
+Middle East,Brain,4.71,3.65,63.91,67,52
+Middle East,Breast,62.3,16.37,64.86,1405,344
+Middle East,Cervical,15.86,8.18,64.18,325,145
+Middle East,Colorectal,30.63,12.8,63.97,667,275
+Middle East,Esophageal,7.61,6.73,64.33,124,107
+Middle East,Kidney,9.43,3.22,64.07,178,52
+Middle East,Leukemia,8.74,5.11,65.2,155,83
+Middle East,Liver,11.12,9.98,65.73,225,195
+Middle East,Lung,33.99,27.19,65.98,740,597
+Middle East,Ovarian,7.83,4.66,64.94,131,66
+Middle East,Pancreatic,10.58,8.68,64.74,205,158
+Middle East,Prostate,36.99,9.17,64.85,824,170
+Middle East,Stomach,13.33,10.46,66.45,274,208
+Middle East,Thyroid,12.37,0.6,64.58,259,0
+Oceania,Bladder,12.99,4.04,71.06,38,8
+Oceania,Brain,5.36,3.95,69.65,13,6
+Oceania,Breast,69.51,16.64,69.4,264,51
+Oceania,Cervical,17.87,8.48,70.25,55,24
+Oceania,Colorectal,33.59,13.68,68.53,114,38
+Oceania,Esophageal,8.71,7.1,68.5,25,14
+Oceania,Kidney,10.52,3.39,69.57,28,1
+Oceania,Leukemia,10.06,5.28,70.18,27,13
+Oceania,Liver,12.81,10.64,68.75,36,28
+Oceania,Lung,39.28,28.91,69.29,143,101
+Oceania,Ovarian,8.96,4.9,71.17,25,13
+Oceania,Pancreatic,11.75,9.21,69.54,35,26
+Oceania,Prostate,42.55,9.68,71.32,161,26
+Oceania,Stomach,15.05,11.26,70.56,45,30
+Oceania,Thyroid,13.93,0.62,70.94,39,0
